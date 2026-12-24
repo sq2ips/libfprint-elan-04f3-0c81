@@ -1189,7 +1189,7 @@ fpi_device_elanmoc2_init (FpiDeviceElanMoC2 *self)
 }
 
 static const FpIdEntry elanmoc2_id_table[] = {
-  {.vid = ELANMOC2_VEND_ID, .pid = 0x0c6c, .driver_data = 0},
+  {.vid = ELANMOC2_VEND_ID, .pid = 0x0c81, .driver_data = 0},
   {.vid = 0, .pid = 0, .driver_data = 0}
 };
 
