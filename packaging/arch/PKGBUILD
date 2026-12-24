@@ -19,7 +19,7 @@ provides=('libfprint' 'libfprint-2.so' 'libfprint-git')
 conflicts=('libfprint' 'libfprint-git')
 options=('!lto')
 source=("libfprint::git+https://gitlab.freedesktop.org/Depau/libfprint.git#branch=elanmoc2"
-        "patch::git+https://github.com/ITx-prash/libfprint-elan-04f3-0c6c.git")
+        "patch::git+https://github.com/sq2ips/libfprint-elan-04f3-0c81.git")
 sha256sums=('SKIP' 'SKIP')
 
 prepare() {
@@ -28,7 +28,7 @@ prepare() {
   install -Dm644 "$srcdir/patch/src/elanmoc2.h" "$srcdir/libfprint/libfprint/drivers/elanmoc2/elanmoc2.h"
 
   # Fail loudly if the device ID ever drifts out of the driver's id_table.
-  grep -q '0x0c6c' "$srcdir/libfprint/libfprint/drivers/elanmoc2/elanmoc2.c" \
+  grep -q '0x0c81' "$srcdir/libfprint/libfprint/drivers/elanmoc2/elanmoc2.c" \
     || { echo "ERROR: 0x0c6c missing from elanmoc2 id_table" >&2; exit 1; }
 }
 
